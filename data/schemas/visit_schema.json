@@ -1,0 +1,15 @@
+{
+  "type": "struct",
+  "fields": [
+    {"name": "visit_id", "type": "string", "nullable": false, "metadata": {"primary_key": true}},
+    {"name": "patient_id", "type": "string", "nullable": false, "metadata": {"foreign_key": "patient_raw.patient_id"}},
+    {"name": "hospital_id", "type": "string", "nullable": false, "metadata": {"foreign_key": "hospital_raw.hospital_id"}},
+    {"name": "admission_date", "type": "date", "nullable": true, "metadata": {"format": "yyyy-MM-dd"}},
+    {"name": "discharge_date", "type": "date", "nullable": true, "metadata": {"format": "yyyy-MM-dd"}},
+    {"name": "diagnosis_code", "type": "string", "nullable": true, "metadata": {"foreign_key": "diagnosis_raw.diagnosis_code"}},
+    {"name": "visit_type", "type": "string", "nullable": true, "metadata": {"allowed_values": ["Inpatient", "Outpatient", "Emergency"]}},
+    {"name": "discharge_disposition", "type": "string", "nullable": true, "metadata": {"allowed_values": ["Home", "Transfer", "Deceased"]}},
+    {"name": "cost", "type": "double", "nullable": true},
+    {"name": "currency", "type": "string", "nullable": true, "metadata": {"default": "INR"}}
+  ]
+}

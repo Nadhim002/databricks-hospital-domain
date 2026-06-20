@@ -1,0 +1,14 @@
+{
+  "type": "struct",
+  "fields": [
+    {"name": "patient_id", "type": "string", "nullable": false, "metadata": {"primary_key": true}},
+    {"name": "first_name", "type": "string", "nullable": true, "metadata": {"pii": true}},
+    {"name": "last_name", "type": "string", "nullable": true, "metadata": {"pii": true}},
+    {"name": "gender", "type": "string", "nullable": true, "metadata": {"allowed_values": ["M", "F", "O", "U"]}},
+    {"name": "dob", "type": "date", "nullable": true, "metadata": {"pii": true, "format": "yyyy-MM-dd"}},
+    {"name": "city", "type": "string", "nullable": true},
+    {"name": "state", "type": "string", "nullable": true},
+    {"name": "insurance_type", "type": "string", "nullable": true, "metadata": {"allowed_values": ["Private", "Public", "Government"]}},
+    {"name": "created_at", "type": "timestamp", "nullable": true, "metadata": {"format": "ISO-8601"}}
+  ]
+}

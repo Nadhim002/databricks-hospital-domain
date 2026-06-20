@@ -1,0 +1,201 @@
+hospital_id,hospital_name,city,state,bed_count,hospital_type,accreditation_level
+H001,Apollo Main Hospital Delhi,Delhi,DL,167,Private,NABH
+H002,Fortis Super Specialty Hyderabad,Hyderabad,TS,184,Private,NABH
+H003,Max Medical Centre Pune,Pune,MH,201,Private,JCI
+H004,Manipal Health City Ahmedabad,Ahmedabad,GJ,218,Private,NABH
+H005,Narayana Institute Lucknow,Lucknow,UP,235,Government,NABH
+H006,AIIMS Clinic Chandigarh,Chandigarh,CH,252,Private,JCI
+H007,Columbia Asia Memorial Hospital Bhopal,Bhopal,MP,269,Private,NABH
+H008,Global Regional Centre Surat,Surat,GJ,286,Private,NABH
+H009,Lilavati World Hospital Coimbatore,Coimbatore,TN,303,Private,JCI
+H010,Medanta Main Hospital Visakhapatnam,Visakhapatnam,AP,320,Government,NABH
+H011,Yashoda Super Specialty Delhi,Delhi,DL,337,Private,NABH
+H012,KIMS Medical Centre Hyderabad,Hyderabad,TS,354,Private,JCI
+H013,Aster Health City Pune,Pune,MH,371,Private,NABH
+H014,Care Institute Ahmedabad,Ahmedabad,GJ,388,Private,NABH
+H015,Sakra Clinic Lucknow,Lucknow,UP,405,Government,JCI
+H016,Wockhardt Memorial Hospital Chandigarh,Chandigarh,CH,422,Private,NABH
+H017,Rainbow Regional Centre Bhopal,Bhopal,MP,439,Private,NABH
+H018,Cloudnine World Hospital Surat,Surat,GJ,456,Private,JCI
+H019,Continental Main Hospital Coimbatore,Coimbatore,TN,473,Private,NABH
+H020,Sunshine Super Specialty Visakhapatnam,Visakhapatnam,AP,490,Government,NABH
+H021,Apollo Medical Centre Delhi,Delhi,DL,507,Private,JCI
+H022,Fortis Health City Hyderabad,Hyderabad,TS,524,Private,NABH
+H023,Max Institute Pune,Pune,MH,541,Private,NABH
+H024,Manipal Clinic Ahmedabad,Ahmedabad,GJ,558,Private,JCI
+H025,Narayana Memorial Hospital Lucknow,Lucknow,UP,575,Government,NABH
+H026,AIIMS Regional Centre Chandigarh,Chandigarh,CH,592,Private,NABH
+H027,Columbia Asia World Hospital Bhopal,Bhopal,MP,609,Private,JCI
+H028,Global Main Hospital Surat,Surat,GJ,626,Private,NABH
+H029,Lilavati Super Specialty Coimbatore,Coimbatore,TN,643,Private,NABH
+H030,Medanta Medical Centre Visakhapatnam,Visakhapatnam,AP,660,Government,JCI
+H031,Yashoda Health City Delhi,Delhi,DL,677,Private,NABH
+H032,KIMS Institute Hyderabad,Hyderabad,TS,694,Private,NABH
+H033,Aster Clinic Pune,Pune,MH,711,Private,JCI
+H034,Care Memorial Hospital Ahmedabad,Ahmedabad,GJ,728,Private,NABH
+H035,Sakra Regional Centre Lucknow,Lucknow,UP,745,Government,NABH
+H036,Wockhardt World Hospital Chandigarh,Chandigarh,CH,762,Private,JCI
+H037,Rainbow Main Hospital Bhopal,Bhopal,MP,779,Private,NABH
+H038,Cloudnine Super Specialty Surat,Surat,GJ,796,Private,NABH
+H039,Continental Medical Centre Coimbatore,Coimbatore,TN,813,Private,JCI
+H040,Sunshine Health City Visakhapatnam,Visakhapatnam,AP,830,Government,NABH
+H041,Apollo Institute Delhi,Delhi,DL,847,Private,NABH
+H042,Fortis Clinic Hyderabad,Hyderabad,TS,864,Private,JCI
+H043,Max Memorial Hospital Pune,Pune,MH,881,Private,NABH
+H044,Manipal Regional Centre Ahmedabad,Ahmedabad,GJ,898,Private,NABH
+H045,Narayana World Hospital Lucknow,Lucknow,UP,915,Government,JCI
+H046,AIIMS Main Hospital Chandigarh,Chandigarh,CH,932,Private,NABH
+H047,Columbia Asia Super Specialty Bhopal,Bhopal,MP,949,Private,NABH
+H048,Global Medical Centre Surat,Surat,GJ,966,Private,JCI
+H049,Lilavati Health City Coimbatore,Coimbatore,TN,983,Private,NABH
+H050,Medanta Institute Visakhapatnam,Visakhapatnam,AP,1000,Government,NABH
+H051,Yashoda Clinic Delhi,Delhi,DL,1017,Private,JCI
+H052,KIMS Memorial Hospital Hyderabad,Hyderabad,TS,1034,Private,NABH
+H053,Aster Regional Centre Pune,Pune,MH,151,Private,NABH
+H054,Care World Hospital Ahmedabad,Ahmedabad,GJ,168,Private,JCI
+H055,Sakra Main Hospital Lucknow,Lucknow,UP,185,Government,NABH
+H056,Wockhardt Super Specialty Chandigarh,Chandigarh,CH,202,Private,NABH
+H057,Rainbow Medical Centre Bhopal,Bhopal,MP,219,Private,JCI
+H058,Cloudnine Health City Surat,Surat,GJ,236,Private,NABH
+H059,Continental Institute Coimbatore,Coimbatore,TN,253,Private,NABH
+H060,Sunshine Clinic Visakhapatnam,Visakhapatnam,AP,270,Government,JCI
+H061,Apollo Memorial Hospital Delhi,Delhi,DL,287,Private,NABH
+H062,Fortis Regional Centre Hyderabad,Hyderabad,TS,304,Private,NABH
+H063,Max World Hospital Pune,Pune,MH,321,Private,JCI
+H064,Manipal Main Hospital Ahmedabad,Ahmedabad,GJ,338,Private,NABH
+H065,Narayana Super Specialty Lucknow,Lucknow,UP,355,Government,NABH
+H066,AIIMS Medical Centre Chandigarh,Chandigarh,CH,372,Private,JCI
+H067,Columbia Asia Health City Bhopal,Bhopal,MP,389,Private,NABH
+H068,Global Institute Surat,Surat,GJ,406,Private,NABH
+H069,Lilavati Clinic Coimbatore,Coimbatore,TN,423,Private,JCI
+H070,Medanta Memorial Hospital Visakhapatnam,Visakhapatnam,AP,440,Government,NABH
+H071,Yashoda Regional Centre Delhi,Delhi,DL,457,Private,NABH
+H072,KIMS World Hospital Hyderabad,Hyderabad,TS,474,Private,JCI
+H073,Aster Main Hospital Pune,Pune,MH,491,Private,NABH
+H074,Care Super Specialty Ahmedabad,Ahmedabad,GJ,508,Private,NABH
+H075,Sakra Medical Centre Lucknow,Lucknow,UP,525,Government,JCI
+H076,Wockhardt Health City Chandigarh,Chandigarh,CH,542,Private,NABH
+H077,Rainbow Institute Bhopal,Bhopal,MP,559,Private,NABH
+H078,Cloudnine Clinic Surat,Surat,GJ,576,Private,JCI
+H079,Continental Memorial Hospital Coimbatore,Coimbatore,TN,593,Private,NABH
+H080,Sunshine Regional Centre Visakhapatnam,Visakhapatnam,AP,610,Government,NABH
+H081,Apollo World Hospital Delhi,Delhi,DL,627,Private,JCI
+H082,Fortis Main Hospital Hyderabad,Hyderabad,TS,644,Private,NABH
+H083,Max Super Specialty Pune,Pune,MH,661,Private,NABH
+H084,Manipal Medical Centre Ahmedabad,Ahmedabad,GJ,678,Private,JCI
+H085,Narayana Health City Lucknow,Lucknow,UP,695,Government,NABH
+H086,AIIMS Institute Chandigarh,Chandigarh,CH,712,Private,NABH
+H087,Columbia Asia Clinic Bhopal,Bhopal,MP,729,Private,JCI
+H088,Global Memorial Hospital Surat,Surat,GJ,746,Private,NABH
+H089,Lilavati Regional Centre Coimbatore,Coimbatore,TN,763,Private,NABH
+H090,Medanta World Hospital Visakhapatnam,Visakhapatnam,AP,780,Government,JCI
+H091,Yashoda Main Hospital Delhi,Delhi,DL,797,Private,NABH
+H092,KIMS Super Specialty Hyderabad,Hyderabad,TS,814,Private,NABH
+H093,Aster Medical Centre Pune,Pune,MH,831,Private,JCI
+H094,Care Health City Ahmedabad,Ahmedabad,GJ,848,Private,NABH
+H095,Sakra Institute Lucknow,Lucknow,UP,865,Government,NABH
+H096,Wockhardt Clinic Chandigarh,Chandigarh,CH,882,Private,JCI
+H097,Rainbow Memorial Hospital Bhopal,Bhopal,MP,899,Private,NABH
+H098,Cloudnine Regional Centre Surat,Surat,GJ,916,Private,NABH
+H099,Continental World Hospital Coimbatore,Coimbatore,TN,933,Private,JCI
+H100,Sunshine Main Hospital Visakhapatnam,Visakhapatnam,AP,950,Government,NABH
+H101,Apollo Super Specialty Delhi,Delhi,DL,967,Private,NABH
+H102,Fortis Medical Centre Hyderabad,Hyderabad,TS,984,Private,JCI
+H103,Max Health City Pune,Pune,MH,1001,Private,NABH
+H104,Manipal Institute Ahmedabad,Ahmedabad,GJ,1018,Private,NABH
+H105,Narayana Clinic Lucknow,Lucknow,UP,1035,Government,JCI
+H106,AIIMS Memorial Hospital Chandigarh,Chandigarh,CH,152,Private,NABH
+H107,Columbia Asia Regional Centre Bhopal,Bhopal,MP,169,Private,NABH
+H108,Global World Hospital Surat,Surat,GJ,186,Private,JCI
+H109,Lilavati Main Hospital Coimbatore,Coimbatore,TN,203,Private,NABH
+H110,Medanta Super Specialty Visakhapatnam,Visakhapatnam,AP,220,Government,NABH
+H111,Yashoda Medical Centre Delhi,Delhi,DL,237,Private,JCI
+H112,KIMS Health City Hyderabad,Hyderabad,TS,254,Private,NABH
+H113,Aster Institute Pune,Pune,MH,271,Private,NABH
+H114,Care Clinic Ahmedabad,Ahmedabad,GJ,288,Private,JCI
+H115,Sakra Memorial Hospital Lucknow,Lucknow,UP,305,Government,NABH
+H116,Wockhardt Regional Centre Chandigarh,Chandigarh,CH,322,Private,NABH
+H117,Rainbow World Hospital Bhopal,Bhopal,MP,339,Private,JCI
+H118,Cloudnine Main Hospital Surat,Surat,GJ,356,Private,NABH
+H119,Continental Super Specialty Coimbatore,Coimbatore,TN,373,Private,NABH
+H120,Sunshine Medical Centre Visakhapatnam,Visakhapatnam,AP,390,Government,JCI
+H121,Apollo Health City Delhi,Delhi,DL,407,Private,NABH
+H122,Fortis Institute Hyderabad,Hyderabad,TS,424,Private,NABH
+H123,Max Clinic Pune,Pune,MH,441,Private,JCI
+H124,Manipal Memorial Hospital Ahmedabad,Ahmedabad,GJ,458,Private,NABH
+H125,Narayana Regional Centre Lucknow,Lucknow,UP,475,Government,NABH
+H126,AIIMS World Hospital Chandigarh,Chandigarh,CH,492,Private,JCI
+H127,Columbia Asia Main Hospital Bhopal,Bhopal,MP,509,Private,NABH
+H128,Global Super Specialty Surat,Surat,GJ,526,Private,NABH
+H129,Lilavati Medical Centre Coimbatore,Coimbatore,TN,543,Private,JCI
+H130,Medanta Health City Visakhapatnam,Visakhapatnam,AP,560,Government,NABH
+H131,Yashoda Institute Delhi,Delhi,DL,577,Private,NABH
+H132,KIMS Clinic Hyderabad,Hyderabad,TS,594,Private,JCI
+H133,Aster Memorial Hospital Pune,Pune,MH,611,Private,NABH
+H134,Care Regional Centre Ahmedabad,Ahmedabad,GJ,628,Private,NABH
+H135,Sakra World Hospital Lucknow,Lucknow,UP,645,Government,JCI
+H136,Wockhardt Main Hospital Chandigarh,Chandigarh,CH,662,Private,NABH
+H137,Rainbow Super Specialty Bhopal,Bhopal,MP,679,Private,NABH
+H138,Cloudnine Medical Centre Surat,Surat,GJ,696,Private,JCI
+H139,Continental Health City Coimbatore,Coimbatore,TN,713,Private,NABH
+H140,Sunshine Institute Visakhapatnam,Visakhapatnam,AP,730,Government,NABH
+H141,Apollo Clinic Delhi,Delhi,DL,747,Private,JCI
+H142,Fortis Memorial Hospital Hyderabad,Hyderabad,TS,764,Private,NABH
+H143,Max Regional Centre Pune,Pune,MH,781,Private,NABH
+H144,Manipal World Hospital Ahmedabad,Ahmedabad,GJ,798,Private,JCI
+H145,Narayana Main Hospital Lucknow,Lucknow,UP,815,Government,NABH
+H146,AIIMS Super Specialty Chandigarh,Chandigarh,CH,832,Private,NABH
+H147,Columbia Asia Medical Centre Bhopal,Bhopal,MP,849,Private,JCI
+H148,Global Health City Surat,Surat,GJ,866,Private,NABH
+H149,Lilavati Institute Coimbatore,Coimbatore,TN,883,Private,NABH
+H150,Medanta Clinic Visakhapatnam,Visakhapatnam,AP,900,Government,JCI
+H151,Yashoda Memorial Hospital Delhi,Delhi,DL,917,Private,NABH
+H152,KIMS Regional Centre Hyderabad,Hyderabad,TS,934,Private,NABH
+H153,Aster World Hospital Pune,Pune,MH,951,Private,JCI
+H154,Care Main Hospital Ahmedabad,Ahmedabad,GJ,968,Private,NABH
+H155,Sakra Super Specialty Lucknow,Lucknow,UP,985,Government,NABH
+H156,Wockhardt Medical Centre Chandigarh,Chandigarh,CH,1002,Private,JCI
+H157,Rainbow Health City Bhopal,Bhopal,MP,1019,Private,NABH
+H158,Cloudnine Institute Surat,Surat,GJ,1036,Private,NABH
+H159,Continental Clinic Coimbatore,Coimbatore,TN,153,Private,JCI
+H160,Sunshine Memorial Hospital Visakhapatnam,Visakhapatnam,AP,170,Government,NABH
+H161,Apollo Regional Centre Delhi,Delhi,DL,187,Private,NABH
+H162,Fortis World Hospital Hyderabad,Hyderabad,TS,204,Private,JCI
+H163,Max Main Hospital Pune,Pune,MH,221,Private,NABH
+H164,Manipal Super Specialty Ahmedabad,Ahmedabad,GJ,238,Private,NABH
+H165,Narayana Medical Centre Lucknow,Lucknow,UP,255,Government,JCI
+H166,AIIMS Health City Chandigarh,Chandigarh,CH,272,Private,NABH
+H167,Columbia Asia Institute Bhopal,Bhopal,MP,289,Private,NABH
+H168,Global Clinic Surat,Surat,GJ,306,Private,JCI
+H169,Lilavati Memorial Hospital Coimbatore,Coimbatore,TN,323,Private,NABH
+H170,Medanta Regional Centre Visakhapatnam,Visakhapatnam,AP,340,Government,NABH
+H171,Yashoda World Hospital Delhi,Delhi,DL,357,Private,JCI
+H172,KIMS Main Hospital Hyderabad,Hyderabad,TS,374,Private,NABH
+H173,Aster Super Specialty Pune,Pune,MH,391,Private,NABH
+H174,Care Medical Centre Ahmedabad,Ahmedabad,GJ,408,Private,JCI
+H175,Sakra Health City Lucknow,Lucknow,UP,425,Government,NABH
+H176,Wockhardt Institute Chandigarh,Chandigarh,CH,442,Private,NABH
+H177,Rainbow Clinic Bhopal,Bhopal,MP,459,Private,JCI
+H178,Cloudnine Memorial Hospital Surat,Surat,GJ,476,Private,NABH
+H179,Continental Regional Centre Coimbatore,Coimbatore,TN,493,Private,NABH
+H180,Sunshine World Hospital Visakhapatnam,Visakhapatnam,AP,510,Government,JCI
+H181,Apollo Main Hospital Delhi,Delhi,DL,527,Private,NABH
+H182,Fortis Super Specialty Hyderabad,Hyderabad,TS,544,Private,NABH
+H183,Max Medical Centre Pune,Pune,MH,561,Private,JCI
+H184,Manipal Health City Ahmedabad,Ahmedabad,GJ,578,Private,NABH
+H185,Narayana Institute Lucknow,Lucknow,UP,595,Government,NABH
+H186,AIIMS Clinic Chandigarh,Chandigarh,CH,612,Private,JCI
+H187,Columbia Asia Memorial Hospital Bhopal,Bhopal,MP,629,Private,NABH
+H188,Global Regional Centre Surat,Surat,GJ,646,Private,NABH
+H189,Lilavati World Hospital Coimbatore,Coimbatore,TN,663,Private,JCI
+H190,Medanta Main Hospital Visakhapatnam,Visakhapatnam,AP,680,Government,NABH
+,City General Hospital,Pune,MH,300,Government,NABH
+H191,,Bangalore,KA,250,Private,NABH
+H002,Fortis Healthcare Delhi Duplicate,Delhi,DL,650,Private,JCI
+H192,Negative Beds Hospital,Mumbai,MH,-100,Private,NABH
+H193,Unknown Type Hospital,Chennai,TN,200,Unknown,NABH
+H194,Valid Extra Hospital,Kochi,KL,400,Private,NABH
+H195,Another Valid Hospital,Indore,MP,350,Government,JCI
+H196,Third Valid Hospital,Surat,GJ,280,Private,NABH
+H003,Kokilaben Duplicate,Bangalore,KA,500,Private,JCI
+H197,Fourth Valid Hospital,Nagpur,MH,420,Government,NABH

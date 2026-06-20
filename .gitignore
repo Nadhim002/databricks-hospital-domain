@@ -1,0 +1,17 @@
+# Databricks Asset Bundle artifacts
+.databricks/
+*.lock.hcl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+
+# IDE / OS
+.vscode/
+.DS_Store
+
+# Environment files

@@ -1,0 +1,10 @@
+{
+  "type": "struct",
+  "fields": [
+    {"name": "diagnosis_code", "type": "string", "nullable": false, "metadata": {"primary_key": true}},
+    {"name": "diagnosis_desc", "type": "string", "nullable": true},
+    {"name": "diagnosis_category", "type": "string", "nullable": true},
+    {"name": "icd10_code", "type": "string", "nullable": true},
+    {"name": "is_chronic", "type": "integer", "nullable": true, "metadata": {"allowed_values": [0, 1]}}
+  ]
+}

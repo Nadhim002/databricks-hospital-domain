@@ -1,0 +1,12 @@
+{
+  "type": "struct",
+  "fields": [
+    {"name": "hospital_id", "type": "string", "nullable": false, "metadata": {"primary_key": true}},
+    {"name": "hospital_name", "type": "string", "nullable": true},
+    {"name": "city", "type": "string", "nullable": true},
+    {"name": "state", "type": "string", "nullable": true},
+    {"name": "bed_count", "type": "integer", "nullable": true},
+    {"name": "hospital_type", "type": "string", "nullable": true, "metadata": {"allowed_values": ["Private", "Government"]}},
+    {"name": "accreditation_level", "type": "string", "nullable": true, "metadata": {"allowed_values": ["NABH", "JCI", "None"]}}
+  ]
+}

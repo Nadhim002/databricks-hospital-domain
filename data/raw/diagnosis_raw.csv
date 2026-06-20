@@ -1,0 +1,201 @@
+diagnosis_code,diagnosis_desc,diagnosis_category,icd10_code,is_chronic
+D001,Hypertension,Cardiology,I10,1
+D002,Chest Pain,Cardiology,R07.9,0
+D003,Heart Failure,Cardiology,I50.9,1
+D004,Hyperlipidemia,Endocrinology,E11.9,1
+D005,Hypothyroidism,Endocrinology,E03.9,1
+D006,Metabolic Syndrome,Endocrinology,E66.9,1
+D007,Asthma,Pulmonology,J45.9,1
+D008,Pneumonia,Pulmonology,J18.9,0
+D009,COPD,Pulmonology,J44.9,1
+D010,Acute Renal Failure,Nephrology,N39.0,0
+D011,Kidney Infection,Nephrology,N18.9,1
+D012,Chronic Kidney Disease,Nephrology,N20.0,0
+D013,Migraine,Neurology,G43.9,1
+D014,Stroke,Neurology,I63.9,0
+D015,Epilepsy,Neurology,G40.9,1
+D016,Osteoporosis,Orthopedics,S72.9,0
+D017,Joint Replacement,Orthopedics,M19.9,1
+D018,Spinal Injury,Orthopedics,M54.5,1
+D019,GERD,Gastroenterology,K21.9,1
+D020,Appendicitis,Gastroenterology,K35.8,0
+D021,Hepatitis,Gastroenterology,K75.9,0
+D022,Prostate Cancer,Oncology,C50.9,1
+D023,Lymphoma,Oncology,C34.9,1
+D024,Melanoma,Oncology,C18.9,1
+D025,Eczema,Dermatology,L30.9,1
+D026,Psoriasis,Dermatology,L40.9,1
+D027,Acne,Dermatology,L03.9,0
+D028,PTSD,Psychiatry,F32.9,1
+D029,Schizophrenia,Psychiatry,F41.9,1
+D030,Insomnia,Psychiatry,F43.1,1
+D031,Anemia,Hematology,D64.9,1
+D032,Leukemia,Hematology,C91.0,1
+D033,Gout,Rheumatology,M06.9,1
+D034,Chest Pain Type 5,Cardiology,I10,1
+D035,Heart Failure Type 1,Cardiology,R07.9,0
+D036,Atrial Fibrillation,Cardiology,I50.9,1
+D037,Diabetes Type 2,Endocrinology,E11.9,1
+D038,Thyroid Disorder,Endocrinology,E03.9,1
+D039,Obesity,Endocrinology,E66.9,1
+D040,Bronchitis,Pulmonology,J45.9,1
+D041,Pleural Effusion,Pulmonology,J18.9,0
+D042,Respiratory Failure,Pulmonology,J44.9,1
+D043,Kidney Stones,Nephrology,N39.0,0
+D044,UTI,Nephrology,N18.9,1
+D045,Acute Renal Failure Type 1,Nephrology,N20.0,0
+D046,Parkinson Disease,Neurology,G43.9,1
+D047,Neuropathy,Neurology,I63.9,0
+D048,Seizure Disorder,Neurology,G40.9,1
+D049,Fracture,Orthopedics,S72.9,0
+D050,Arthritis,Orthopedics,M19.9,1
+D051,Back Pain,Orthopedics,M54.5,1
+D052,Gastritis,Gastroenterology,K21.9,1
+D053,Colitis,Gastroenterology,K35.8,0
+D054,Peptic Ulcer,Gastroenterology,K75.9,0
+D055,Breast Cancer,Oncology,C50.9,1
+D056,Lung Cancer,Oncology,C34.9,1
+D057,Colon Cancer,Oncology,C18.9,1
+D058,Cellulitis,Dermatology,L30.9,1
+D059,Dermatitis,Dermatology,L40.9,1
+D060,Skin Infection,Dermatology,L03.9,0
+D061,Depression,Psychiatry,F32.9,1
+D062,Anxiety Disorder,Psychiatry,F41.9,1
+D063,Bipolar Disorder,Psychiatry,F43.1,1
+D064,Hemophilia,Hematology,D64.9,1
+D065,Sickle Cell Disease,Hematology,C91.0,1
+D066,Rheumatoid Arthritis,Rheumatology,M06.9,1
+D067,Heart Failure Type 3,Cardiology,I10,1
+D068,Atrial Fibrillation Type 4,Cardiology,R07.9,0
+D069,Coronary Artery Disease,Cardiology,I50.9,1
+D070,Hyperlipidemia Type 1,Endocrinology,E11.9,1
+D071,Hypothyroidism Type 2,Endocrinology,E03.9,1
+D072,Metabolic Syndrome Type 3,Endocrinology,E66.9,1
+D073,Asthma Type 4,Pulmonology,J45.9,1
+D074,Pneumonia Type 5,Pulmonology,J18.9,0
+D075,COPD Type 1,Pulmonology,J44.9,1
+D076,Kidney Infection Type 2,Nephrology,N39.0,0
+D077,Chronic Kidney Disease Type 3,Nephrology,N18.9,1
+D078,Kidney Stones Type 4,Nephrology,N20.0,0
+D079,Migraine Type 5,Neurology,G43.9,1
+D080,Stroke Type 1,Neurology,I63.9,0
+D081,Epilepsy Type 2,Neurology,G40.9,1
+D082,Osteoporosis Type 3,Orthopedics,S72.9,0
+D083,Joint Replacement Type 4,Orthopedics,M19.9,1
+D084,Spinal Injury Type 5,Orthopedics,M54.5,1
+D085,GERD Type 1,Gastroenterology,K21.9,1
+D086,Appendicitis Type 2,Gastroenterology,K35.8,0
+D087,Hepatitis Type 3,Gastroenterology,K75.9,0
+D088,Prostate Cancer Type 4,Oncology,C50.9,1
+D089,Lymphoma Type 5,Oncology,C34.9,1
+D090,Melanoma Type 1,Oncology,C18.9,1
+D091,Eczema Type 2,Dermatology,L30.9,1
+D092,Psoriasis Type 3,Dermatology,L40.9,1
+D093,Acne Type 4,Dermatology,L03.9,0
+D094,PTSD Type 5,Psychiatry,F32.9,1
+D095,Schizophrenia Type 1,Psychiatry,F41.9,1
+D096,Insomnia Type 2,Psychiatry,F43.1,1
+D097,Leukemia Type 3,Hematology,D64.9,1
+D098,Thrombocytopenia,Hematology,C91.0,1
+D099,Fibromyalgia,Rheumatology,M06.9,1
+D100,Atrial Fibrillation Type 1,Cardiology,I10,1
+D101,Coronary Artery Disease Type 2,Cardiology,R07.9,0
+D102,Angina Pectoris,Cardiology,I50.9,1
+D103,Diabetes Type 2 Type 4,Endocrinology,E11.9,1
+D104,Thyroid Disorder Type 5,Endocrinology,E03.9,1
+D105,Obesity Type 1,Endocrinology,E66.9,1
+D106,Bronchitis Type 2,Pulmonology,J45.9,1
+D107,Pleural Effusion Type 3,Pulmonology,J18.9,0
+D108,Respiratory Failure Type 4,Pulmonology,J44.9,1
+D109,UTI Type 5,Nephrology,N39.0,0
+D110,Acute Renal Failure Type 1,Nephrology,N18.9,1
+D111,Kidney Infection Type 2,Nephrology,N20.0,0
+D112,Parkinson Disease Type 3,Neurology,G43.9,1
+D113,Neuropathy Type 4,Neurology,I63.9,0
+D114,Seizure Disorder Type 5,Neurology,G40.9,1
+D115,Fracture Type 1,Orthopedics,S72.9,0
+D116,Arthritis Type 2,Orthopedics,M19.9,1
+D117,Back Pain Type 3,Orthopedics,M54.5,1
+D118,Gastritis Type 4,Gastroenterology,K21.9,1
+D119,Colitis Type 5,Gastroenterology,K35.8,0
+D120,Peptic Ulcer Type 1,Gastroenterology,K75.9,0
+D121,Breast Cancer Type 2,Oncology,C50.9,1
+D122,Lung Cancer Type 3,Oncology,C34.9,1
+D123,Colon Cancer Type 4,Oncology,C18.9,1
+D124,Cellulitis Type 5,Dermatology,L30.9,1
+D125,Dermatitis Type 1,Dermatology,L40.9,1
+D126,Skin Infection Type 2,Dermatology,L03.9,0
+D127,Depression Type 3,Psychiatry,F32.9,1
+D128,Anxiety Disorder Type 4,Psychiatry,F41.9,1
+D129,Bipolar Disorder Type 5,Psychiatry,F43.1,1
+D130,Sickle Cell Disease Type 1,Hematology,D64.9,1
+D131,Anemia Type 2,Hematology,C91.0,1
+D132,Lupus,Rheumatology,M06.9,1
+D133,Coronary Artery Disease Type 4,Cardiology,I10,1
+D134,Angina Pectoris Type 5,Cardiology,R07.9,0
+D135,Cardiac Arrhythmia,Cardiology,I50.9,1
+D136,Hyperlipidemia Type 2,Endocrinology,E11.9,1
+D137,Hypothyroidism Type 3,Endocrinology,E03.9,1
+D138,Metabolic Syndrome Type 4,Endocrinology,E66.9,1
+D139,Asthma Type 5,Pulmonology,J45.9,1
+D140,Pneumonia Type 1,Pulmonology,J18.9,0
+D141,COPD Type 2,Pulmonology,J44.9,1
+D142,Chronic Kidney Disease Type 3,Nephrology,N39.0,0
+D143,Kidney Stones Type 4,Nephrology,N18.9,1
+D144,UTI Type 5,Nephrology,N20.0,0
+D145,Migraine Type 1,Neurology,G43.9,1
+D146,Stroke Type 2,Neurology,I63.9,0
+D147,Epilepsy Type 3,Neurology,G40.9,1
+D148,Osteoporosis Type 4,Orthopedics,S72.9,0
+D149,Joint Replacement Type 5,Orthopedics,M19.9,1
+D150,Spinal Injury Type 1,Orthopedics,M54.5,1
+D151,GERD Type 2,Gastroenterology,K21.9,1
+D152,Appendicitis Type 3,Gastroenterology,K35.8,0
+D153,Hepatitis Type 4,Gastroenterology,K75.9,0
+D154,Prostate Cancer Type 5,Oncology,C50.9,1
+D155,Lymphoma Type 1,Oncology,C34.9,1
+D156,Melanoma Type 2,Oncology,C18.9,1
+D157,Eczema Type 3,Dermatology,L30.9,1
+D158,Psoriasis Type 4,Dermatology,L40.9,1
+D159,Acne Type 5,Dermatology,L03.9,0
+D160,PTSD Type 1,Psychiatry,F32.9,1
+D161,Schizophrenia Type 2,Psychiatry,F41.9,1
+D162,Insomnia Type 3,Psychiatry,F43.1,1
+D163,Thrombocytopenia Type 4,Hematology,D64.9,1
+D164,Hemophilia Type 5,Hematology,C91.0,1
+D165,Vasculitis,Rheumatology,M06.9,1
+D166,Angina Pectoris Type 2,Cardiology,I10,1
+D167,Cardiac Arrhythmia Type 3,Cardiology,R07.9,0
+D168,Valvular Disease,Cardiology,I50.9,1
+D169,Diabetes Type 2 Type 5,Endocrinology,E11.9,1
+D170,Thyroid Disorder Type 1,Endocrinology,E03.9,1
+D171,Obesity Type 2,Endocrinology,E66.9,1
+D172,Bronchitis Type 3,Pulmonology,J45.9,1
+D173,Pleural Effusion Type 4,Pulmonology,J18.9,0
+D174,Respiratory Failure Type 5,Pulmonology,J44.9,1
+D175,Acute Renal Failure Type 1,Nephrology,N39.0,0
+D176,Kidney Infection Type 2,Nephrology,N18.9,1
+D177,Chronic Kidney Disease Type 3,Nephrology,N20.0,0
+D178,Parkinson Disease Type 4,Neurology,G43.9,1
+D179,Neuropathy Type 5,Neurology,I63.9,0
+D180,Seizure Disorder Type 1,Neurology,G40.9,1
+D181,Fracture Type 2,Orthopedics,S72.9,0
+D182,Arthritis Type 3,Orthopedics,M19.9,1
+D183,Back Pain Type 4,Orthopedics,M54.5,1
+D184,Gastritis Type 5,Gastroenterology,K21.9,1
+D185,Colitis Type 1,Gastroenterology,K35.8,0
+D186,Peptic Ulcer Type 2,Gastroenterology,K75.9,0
+D187,Breast Cancer Type 3,Oncology,C50.9,1
+D188,Lung Cancer Type 4,Oncology,C34.9,1
+D189,Colon Cancer Type 5,Oncology,C18.9,1
+D190,Cellulitis Type 1,Dermatology,L30.9,1
+,Missing Code Row,Cardiology,,0
+D191,,Endocrinology,E11.9,1
+D192,No Category Diagnosis,,J45.9,0
+D001,Hypertension Duplicate,Cardiology,I10,1
+D193,Invalid Chronic Flag,Pulmonology,J45.9,2
+D194,Valid Extra Diagnosis,Cardiology,I21.9,0
+D195,Another Valid Diagnosis,Neurology,G35,1
+D002,Chest Pain Duplicate,Cardiology,R07.9,0
+D196,Third Valid Diagnosis,Oncology,C25.9,1
+D197,Fourth Valid Diagnosis,Rheumatology,M10.9,1

@@ -1,0 +1,93 @@
+---
+title: Entity Relationship Data Model
+config:
+  themeCSS: |
+    .titleText {
+      font-size: 28px !important;
+      font-weight: 700 !important;
+    }
+---
+erDiagram
+    DIM_PATIENT ||--o{ FACT_VISIT : "patient_id"
+    DIM_HOSPITAL ||--o{ FACT_VISIT : "hospital_id"
+    DIM_DIAGNOSIS ||--o{ FACT_VISIT : "diagnosis_code"
+
+    DIM_PATIENT {
+        string patient_id PK
+        string patient_first_last_name_masked
+        string gender
+        date dob
+        string city
+        string state
+        string insurance_type
+    }
+
+    DIM_HOSPITAL {
+        string hospital_id PK
+        string hospital_name
+        string city
+        string state
+        int bed_count
+        string hospital_type
+    }
+
+    DIM_DIAGNOSIS {
+        string diagnosis_code PK
+        string diagnosis_desc
+        string diagnosis_category
+        string icd10_code
+        int is_chronic
+    }
+
+    FACT_VISIT {
+        string visit_id PK
+        string patient_id FK
+        string hospital_id FK
+        string diagnosis_code FK
+        date admission_date
+        date discharge_date
+        string visit_type
+        string discharge_disposition
+        double cost
+        string currency
+    }
+
+    HOSPITAL_DISEASE_KPI {
+        string hospital_id
+        string hospital_name
+        string diagnosis_category
+        int total_visits
+        int total_readmissions
+        double readmission_rate
+        double total_cost
+        double avg_cost
+    }
+
+    HOSPITAL_OPERATIONS_KPI {
+        string hospital_id
+        string hospital_name
+        string hospital_type
+        int total_visits
+        int inpatient_visits
+        int emergency_visits
+        double avg_length_of_stay
+        double visits_per_bed
+        double transfer_rate
+        double deceased_rate
+    }
+
+    COST_ANALYSIS_KPI {
+        string insurance_type
+        string hospital_id
+        string hospital_name
+        string diagnosis_category
+        int is_chronic
+        int total_visits
+        double total_cost
+        double readmission_cost
+        double readmission_cost_share
+    }
+
+    FACT_VISIT ||--o{ HOSPITAL_DISEASE_KPI : "readmission analysis"
+    FACT_VISIT ||--o{ HOSPITAL_OPERATIONS_KPI : "operations analysis"
+    FACT_VISIT ||--o{ COST_ANALYSIS_KPI : "cost analysis"

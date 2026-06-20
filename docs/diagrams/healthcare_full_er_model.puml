@@ -1,0 +1,176 @@
+@startuml healthcare_full_er_model
+title Healthcare End-to-End Project - Component Data Flow
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam linetype ortho
+skinparam defaultFontName Arial
+skinparam defaultFontSize 11
+skinparam nodesep 30
+skinparam ranksep 40
+skinparam componentStyle rectangle
+
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #607D8B
+}
+
+skinparam package {
+  BorderThickness 2
+}
+
+legend bottom
+  |= Symbol |= Meaning |
+  | [ ] | Process step |
+  | database | Data table |
+  | --> | Valid flow |
+  | ..> | Reject / derived |
+endlegend
+
+
+' ==========================================================
+' SOURCE
+' ==========================================================
+package "SOURCE  (ADLS staging)" #ECEFF1 {
+
+  component [patient_raw.csv] as src_p
+  component [hospital_raw.csv] as src_h
+  component [diagnosis_raw.csv] as src_d
+  component [visit_raw.csv] as src_v
+}
+
+
+' ==========================================================
+' BRONZE
+' ==========================================================
+package "BRONZE  (ibrahim.bronze)" #FFF3E0 {
+
+  component [Autoloader\ninferSchema] as auto #FFE0B2
+  component [Validation\nbronze_input_handling.py] as val #FFCC80
+
+  together {
+    database "patient_raw" as br_p
+    database "hospital_raw" as br_h
+    database "diagnosis_raw" as br_d
+    database "visit_raw" as br_v
+  }
+
+  together {
+    database "quarantine_patient_raw" as q_p #FFCDD2
+    database "quarantine_hospital_raw" as q_h #FFCDD2
+    database "quarantine_diagnosis_raw" as q_d #FFCDD2
+    database "quarantine_visit_raw" as q_v #FFCDD2
+  }
+}
+
+
+' ==========================================================
+' SILVER
+' ==========================================================
+package "SILVER  (ibrahim.silver)" #E8F5E9 {
+
+  together {
+    database "dim_patient" as sl_p #C8E6C9
+    database "dim_hospital" as sl_h #C8E6C9
+    database "dim_diagnosis" as sl_d #C8E6C9
+  }
+
+  database "fact_visit" as sl_f #BBDEFB
+}
+
+
+' ==========================================================
+' GOLD
+' ==========================================================
+package "GOLD  (ibrahim.gold)" #FFF8E1 {
+
+  together {
+    database "hospital_disease_kpi" as gl_k #FFE082
+    database "hospital_operations_kpi" as gl_o #FFE082
+    database "cost_analysis_kpi" as gl_c #FFE082
+  }
+}
+
+
+' ==========================================================
+' FLOW - SOURCE to BRONZE
+' ==========================================================
+src_p --> auto
+src_h --> auto
+src_d --> auto
+src_v --> auto
+
+auto --> val : ingest
+
+
+' ==========================================================
+' FLOW - VALID rows
+' ==========================================================
+val --> br_p : valid
+val --> br_h : valid
+val --> br_d : valid
+val --> br_v : valid
+
+
+' ==========================================================
+' FLOW - REJECTED rows
+' ==========================================================
+val ..> q_p : reject
+val ..> q_h : reject
+val ..> q_d : reject
+val ..> q_v : reject
+
+
+' ==========================================================
+' FLOW - BRONZE to SILVER
+' ==========================================================
+br_p --> sl_p : mask PII
+br_h --> sl_h : dedup
+br_d --> sl_d : dedup
+br_v --> sl_f : join dims
+
+
+' ==========================================================
+' FLOW - SILVER FK
+' ==========================================================
+sl_p --> sl_f : patient_id
+sl_h --> sl_f : hospital_id
+sl_d --> sl_f : diagnosis_code
+
+
+' ==========================================================
+' FLOW - SILVER to GOLD
+' ==========================================================
+sl_f ..> gl_k : readmission KPIs
+sl_f ..> gl_o : operations KPIs
+sl_f ..> gl_c : cost KPIs
+
+
+' ==========================================================
+' NOTES
+' ==========================================================
+note right of val
+  Valid rows -> bronze tables
+  Bad rows -> quarantine tables
+  Bad rows never enter bronze raw
+end note
+
+note bottom of gl_k
+  Grain: hospital + diagnosis
+  Metric: 30-day readmission rate
+end note
+
+note bottom of gl_o
+  Grain: hospital
+  Metrics: LOS, visit mix,
+  bed utilization, outcomes
+end note
+
+note bottom of gl_c
+  Grain: insurance + hospital
+  + diagnosis + chronic flag
+  Metrics: total/avg cost,
+  readmission cost share
+end note
+
+@enduml
