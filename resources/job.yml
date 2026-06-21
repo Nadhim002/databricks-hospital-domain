@@ -82,3 +82,12 @@ resources:
       queue:
         enabled: true
       performance_target: PERFORMANCE_OPTIMIZED
+
+      email_notifications:
+        on_failure:
+          - mnadhim@cainc.com
+        on_start:
+          - mnadhim@cainc.com
+        on_success:
+          - mnadhim@cainc.com
+        no_alert_for_skipped_runs: true
